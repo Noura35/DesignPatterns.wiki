@@ -43,6 +43,11 @@
 
     <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png" height="300" >
 
+   => l'interface **strategy**  doit avoir une seule méthode à implémenter : interface fonctionnel
+   => 1 seul méthode dans l'interface 
+   => cardinalité =1
+
+
     ###### _observer_
     ###### _chain of responsability_
     ###### _command_    
