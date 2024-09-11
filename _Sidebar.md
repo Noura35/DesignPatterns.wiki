@@ -1,3 +1,5 @@
+![design pattern](https://bgasparotto.com/wp-content/uploads/2016/11/design-patterns-logo-2.png)
+
 Design Patterns:
 1. Creation
    * class
