@@ -1,43 +1,78 @@
-En informatique, et plus particulièrement en développement logiciel, un patron de conception est un arrangement caractéristique de modules, reconnu comme bonne pratique en réponse à un problème de conception d'un logiciel. Il décrit une solution standard, utilisable dans la conception de différents logiciels.
+1. un **modele de conception** qui consiste à résourdre un probleme qui se produit frequement.
+
+1. offre :
+
+    * une **doc d'une experience éprouvé** de conception.
+    * une **identification** + **spécification d'abstractions** qui sont au dessus du niveau des simples _classes_ et _instances_ 
+    * une **moyen** de **doc de logiciels**
+    * aide à la construction des **logiciels** **complexes** + **hétérogenes** répondant à des propriétés précise. 
+
+ 
+
+1. classification:
+   1. Creation
+
+   1. Structure
+
+   1. Comportement
+
+1. portée des design pattern 
+
+   1. class
+
+       => relation entre les classes + leurs sous classes 
+
+       => réutilisation:  **héritage**
+
+   1. object
+
+       => relation entre les objets 
+
+       => réutilisation:  **composition**
 
 
-# Creation
-## class
-#### factory method
+1. classificaton **GOF** des design pattern:
 
-## object
+    ###  creation
+    ####  class
+    ###### factory method
 
-#### abstract factory
-#### builder
-#### prototype    
-#### singleton
+    ####  object
 
-# Structure
-## class
-#### adapter
-
-## object
-#### adapter
-#### bridge    
-#### composite
-#### decorator
-#### facade    
-#### proxy
-#### flyweight
+    ###### abstract factory
+    ###### builder
+    ###### prototype    
+    ###### singleton
 
 
-# Comportement
-## class
-#### interpreter
-#### template method    
 
-## object
-#### chain of responsability
-#### command    
-#### iterator
-#### mediator
-#### memento    
-#### observer
-#### state
-#### strategy
-#### visitor
+### Structure
+#### class
+###### adapter
+
+#### object
+###### adapter
+###### bridge    
+###### composite
+###### decorator
+###### facade    
+###### proxy
+###### flyweight
+
+
+### Comportement
+#### class
+###### interpreter
+###### template method    
+
+#### object
+###### chain of responsability
+###### command    
+###### iterator
+###### mediator
+###### memento    
+###### observer
+###### state
+###### strategy
+###### visitor
+
