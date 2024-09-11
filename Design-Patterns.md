@@ -32,20 +32,44 @@
 
 1. classificaton **GOF** des design pattern:
 
-    ###  creation
+    ### 1. Comportement
+    #### class
+    ###### _interpreter_
+    ###### _template method_  
+
+    #### object
+    ###### _strategy_
+-> definir une famille de l'algo + encapsuler chaque methode dans un classe + les rendre interchangeable tout en assure que chaque algo puisse évoluer indépendament de clients qui l'utilise. 
+
+![strategy](https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png)
+
+    ###### _observer_
+    ###### _chain of responsability_
+    ###### _command_    
+    ###### _iterator_
+    ###### _mediator_
+    ###### _memento_    
+    ###### _state_
+    ###### _visitor_
+
+
+
+
+
+    ### 2. Creation
     ####  class
-    ###### factory method
+    ###### _factory method_
 
     ####  object
 
-    ###### abstract factory
-    ###### builder
-    ###### prototype    
-    ###### singleton
+    ###### _abstract factory_
+    ###### _builder_
+    ###### _prototype_    
+    ###### _singleton_
 
 
 
-### Structure
+### 3. Structure
 #### class
 ###### adapter
 
@@ -59,19 +83,4 @@
 ###### flyweight
 
 
-### Comportement
-#### class
-###### interpreter
-###### template method    
-
-#### object
-###### chain of responsability
-###### command    
-###### iterator
-###### mediator
-###### memento    
-###### observer
-###### state
-###### strategy
-###### visitor
 
