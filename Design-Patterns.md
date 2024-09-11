@@ -2,14 +2,14 @@ En informatique, et plus particulièrement en développement logiciel, un patron
 
 
 # Creation
-  ** * class**
-       **1. factory method**
-   *** object**
+   * class
+       1. factory method
+   * object
 
-     **1.  abstract factory**
-     **1.  builder**
-     **1.  prototype    **
-     **1. singleton**
+     1.  abstract factory
+     1.  builder
+     1.  prototype    
+     1. singleton
 
 # Structure
    * class
