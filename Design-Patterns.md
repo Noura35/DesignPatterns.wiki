@@ -3,7 +3,7 @@ En informatique, et plus particulièrement en développement logiciel, un patron
 
 # Creation
 ## class
-###### factory method
+#### factory method
 
 ## object
 
