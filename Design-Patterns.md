@@ -14,14 +14,30 @@ En informatique, et plus particulièrement en développement logiciel, un patron
 
 # Structure
 ## class
-#### abstract factory
-#### builder
-#### prototype    
-#### singleton
+#### adapter
 
 ## object
+#### adapter
+#### bridge    
+#### composite
+#### decorator
+#### facade    
+#### proxy
+#### flyweight
+
 
 # Comportement
 ## class
+#### interpreter
+#### template method    
 
 ## object
+#### chain of responsability
+#### command    
+#### iterator
+#### mediator
+#### memento    
+#### observer
+#### state
+#### strategy
+#### visitor
