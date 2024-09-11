@@ -39,9 +39,9 @@
 
     #### object
     ###### _strategy_
--> definir une famille de l'algo + encapsuler chaque methode dans un classe + les rendre interchangeable tout en assure que chaque algo puisse évoluer indépendament de clients qui l'utilise. 
+      -> definir une famille de l'algo + encapsuler chaque methode dans un classe + les rendre interchangeable tout en assure que chaque algo   puisse évoluer indépendament de clients qui l'utilise. 
 
-![strategy](https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png)
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Strategy_Pattern_in_UML.png" height="300" >
 
     ###### _observer_
     ###### _chain of responsability_
