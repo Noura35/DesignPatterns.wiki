@@ -9,16 +9,19 @@
 
  
 
+
 1. classification:
    1. Creation
 -> la maniere dont un objet ou un ensemble d'objet peuvent : **crées , initialisé , configurations**
 
    1. Structure
--> la maniere dont doit etre **connectés** des objects d'app afin de rendre ces cnx : indépendantes des evolutions future de l'app 
-=> facile à maintenir
+-> la maniere dont doit etre **connectés** des objects d'app afin de rendre ces cnx indépendantes** des evolutions future** de l'app 
+=>** facile à maintenir**
 
    1. Comportement
 -> comportement d'**interaction** entre objets => gestion des **interactions dynamique** entre des classes et des objets.
+
+
 
 1. portée des design pattern 
 
