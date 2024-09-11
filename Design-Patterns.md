@@ -45,7 +45,7 @@
 
    => l'interface **strategy**  doit avoir **une seule méthode** à implémenter : _interface fonctionnel_
 
-   => **1 seul méthode **dans l'interface + **cardinalité =1**
+   => 1 seul méthode dans l'interface + **cardinalité =1**
 
 
     ###### _observer_
